@@ -1,0 +1,33 @@
+# Arquivos de Build/Compilação
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Dependências
+/node_modules/
+/packages/
+SellersMVC/wwwroot/lib/
+    
+# Configurações locais e segredos
+appsettings.Development.json
+appsettings.Local.json
+*.secrets.json
+
+# Banco de dados e Cache
+*.db
+*.sqlite
+*.sqlite3
+*.cache
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
